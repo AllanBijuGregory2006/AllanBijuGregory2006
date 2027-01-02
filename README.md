@@ -6,7 +6,9 @@ I study **Computer Science and Economics at the University of Wisconsin–Madiso
 
 ### [FamilyFinanceChat](https://github.com/AllanBijuGregory/FamilyFinanceChat) · AI for financial education
 
-Financial advising students practice interviewing an AI client. In sessions with **six participants**, our capstone team found that students wanted help starting the conversation. As a frontend engineer, I worked on the avatar instructions, consent screen, and controls for ending a session.
+FamilyFinanceChat lets financial advising students practice uncovering a family’s goals, financial constraints, and priorities through conversations with AI clients. Instructors use a dashboard to review transcripts, assess how students build trust, and see automated scores for question quality across seven dimensions.
+
+As a frontend engineer on our capstone team, I helped extend the text-based simulation to support interactive avatars. I worked on how students prepare for a session, give consent, and control the conversation.
 
 **Project stack** · React, OpenAI, Qdrant, Docker
 
